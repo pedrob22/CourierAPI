@@ -1,6 +1,6 @@
 # Courier API Laravel 8
 
-Project ini dibuat dengan Laravel 8 agar tetap kompatibel dengan PHP 7.4 dan cocok untuk environment XAMPP.
+
 
 ## Fitur
 
@@ -144,6 +144,4 @@ Gunakan payload yang sama seperti endpoint store.
 DELETE /api/couriers/{id}
 ```
 
-## Catatan Github
 
-Saya bisa menyiapkan repository lokal dan commit. Untuk langkah upload ke repository public Github, dibutuhkan akses akun Github yang aktif di mesin ini atau kredensial dari user.
